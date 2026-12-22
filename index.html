@@ -2,13 +2,13 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Bài quiz trắc nghiệm Pháp luật đại cương gồm 496 câu hỏi theo 6 bài và phần bổ sung, có đáp án chuẩn và giải thích chi tiết.">
 <meta name="theme-color" content="#5c2318">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <title>UTE Legal Quest – Học pháp luật qua trò chơi</title>
 <meta name="claude:search" content="Trang trắc nghiệm Pháp luật đại cương 496 câu theo 6 bài và phần bổ sung, có luyện tập và thi thử. Thống kê tỉ lệ đúng sai, liệt kê các câu hay làm sai để luyện lại.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235c2318'/%3E%3Cpath d='M32 13v38M17 24h30M17 24l-7 15h14zM47 24l-7 15h14zM23 51h18' fill='none' stroke='%23d6a650' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="icon-192.png">
 <style>
 :root{
   --bg:#faf4f0;
@@ -620,8 +620,10 @@ body{padding-bottom:60px}
 .progress-fill,.bar i,.xp i,.cc-prog u{box-shadow:inset 0 1px 0 #ffffff66}
 @media(hover:hover){.fn button:hover,.chapter-card:hover{transform:translateY(-2px)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style></head>
-<body><div id="themeBar" role="group" aria-label="Chế độ hiển thị"><button type="button" data-t="light">Sáng</button><button type="button" data-t="dark">Tối</button><button type="button" data-t="auto">Theo máy</button></div><aside class="nav" id="nav"><span class="brand"><b>HCMUTE</b>UTE Legal Quest</span><button type="button" id="menuBtn" class="btn btn-outline btn-sm">Menu</button><nav><button type="button" data-go="dash"><svg class="ic" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>Tổng quan</button><button type="button" data-go="noidung"><svg class="ic" viewBox="0 0 24 24"><path d="M4 4h6a2 2 0 012 2v14a3 3 0 00-3-2H4zM20 4h-6a2 2 0 00-2 2v14a3 3 0 013-2h5z"/></svg>Học Pháp luật</button><button type="button" data-go="setup" data-m="practice"><svg class="ic" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8M20 12v8H4V4h11"/></svg>Luyện tập</button><button type="button" data-go="setup" data-m="exam"><svg class="ic" viewBox="0 0 24 24"><path d="M12 7v5l3 2M12 3a9 9 0 100 18 9 9 0 000-18"/></svg>Thi thử</button><button type="button" data-q="debug"><svg class="ic" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/></svg>Rà lỗi pháp luật</button><button type="button" data-q="badges"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3a6 6 0 100 12 6 6 0 000-12M9 14l-1 7 4-2 4 2-1-7"/></svg>Thành tích</button><button type="button" data-go="statsPanel"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Thống kê</button></nav></aside>
+</style><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#7b3326"><link rel="apple-touch-icon" href="icon-192.png">
+<style>.nav,.quiz-top,.review-top{padding-top:max(10px,env(safe-area-inset-top))}#splash{position:fixed;inset:0;z-index:99;background:#7b3326;color:#fff;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;animation:out .4s 1s forwards}#splash img{width:112px;border-radius:24px}@keyframes out{to{opacity:0;visibility:hidden}}
+#appBar{position:fixed;left:10px;bottom:calc(62px + env(safe-area-inset-bottom,0px));z-index:31;display:flex;gap:8px;flex-wrap:wrap}#appBar>*{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 12px}</style></head>
+<body><div id="splash"><img src="icon-192.png" alt=""><b>UTE LEGAL QUEST</b><small>HỌC TẬP – LUYỆN TẬP – DEBUG</small></div><div id="appBar"><span id="off" hidden>Đang ngoại tuyến</span><button type="button" id="inst" hidden>Cài đặt ứng dụng</button><button type="button" id="upd" hidden>Có bản mới, cập nhật</button></div><div id="themeBar" role="group" aria-label="Chế độ hiển thị"><button type="button" data-t="light">Sáng</button><button type="button" data-t="dark">Tối</button><button type="button" data-t="auto">Theo máy</button></div><aside class="nav" id="nav"><span class="brand"><b>HCMUTE</b>UTE Legal Quest</span><button type="button" id="menuBtn" class="btn btn-outline btn-sm">Menu</button><nav><button type="button" data-go="dash"><svg class="ic" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>Tổng quan</button><button type="button" data-go="noidung"><svg class="ic" viewBox="0 0 24 24"><path d="M4 4h6a2 2 0 012 2v14a3 3 0 00-3-2H4zM20 4h-6a2 2 0 00-2 2v14a3 3 0 013-2h5z"/></svg>Học Pháp luật</button><button type="button" data-go="setup" data-m="practice"><svg class="ic" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8M20 12v8H4V4h11"/></svg>Luyện tập</button><button type="button" data-go="setup" data-m="exam"><svg class="ic" viewBox="0 0 24 24"><path d="M12 7v5l3 2M12 3a9 9 0 100 18 9 9 0 000-18"/></svg>Thi thử</button><button type="button" data-q="debug"><svg class="ic" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/></svg>Rà lỗi pháp luật</button><button type="button" data-q="badges"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3a6 6 0 100 12 6 6 0 000-12M9 14l-1 7 4-2 4 2-1-7"/></svg>Thành tích</button><button type="button" data-go="statsPanel"><svg class="ic" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Thống kê</button></nav></aside>
 <!-- ================= HOME ================= -->
 <section id="screen-home" class="screen active">
   
@@ -1691,6 +1693,33 @@ document.addEventListener('click',e=>{const b=e.target.closest('#nav [data-go],#
 document.querySelectorAll('#homeBtn,#reviewHomeBtn,#confirmOk').forEach(b=>b.addEventListener('click',dash));
 window.onerror=()=>{const d=$('dash');if(d)d.insertAdjacentHTML('afterbegin','<div class="g">Có lỗi xảy ra. Hãy tải lại trang.</div>')};
 dash();
+})();
+</script>
+<script>
+(function(){
+const $=id=>document.getElementById(id),native=!!(window.Capacitor&&Capacitor.isNativePlatform&&Capacitor.isNativePlatform());
+const net=()=>{$('off').hidden=navigator.onLine};addEventListener('online',net);addEventListener('offline',net);net();
+const cur=()=>(document.querySelector('.screen.active')||{}).id;
+function back(){
+  if(!$('confirmModal').hidden){$('confirmCancel').click();return true}
+  if(!$('paletteModal').hidden){$('paletteClose').click();return true}
+  if($('nav').classList.contains('open')){$('nav').classList.remove('open');return true}
+  const c=cur();if(c==='screen-home')return false;
+  $({'screen-quiz':'quitBtn','screen-game':'gBack','screen-result':'homeBtn','screen-review':$('reviewBackBtn').hidden?'reviewHomeBtn':'reviewBackBtn'}[c]).click();return true}
+if(native){const A=Capacitor.Plugins.App;if(A)A.addListener('backButton',()=>{if(!back())A.exitApp()});return}
+let pushed=false;const push=()=>{if(!pushed&&cur()!=='screen-home'){history.pushState({q:1},'');pushed=true}};
+document.addEventListener('click',()=>setTimeout(push));
+addEventListener('popstate',()=>{pushed=false;back();setTimeout(push)});
+let ev;addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;$('inst').hidden=false});
+$('inst').onclick=()=>{ev.prompt();$('inst').hidden=true};
+if('serviceWorker' in navigator&&location.protocol.startsWith('http')){
+  const had=!!navigator.serviceWorker.controller;let asked=false;
+  navigator.serviceWorker.register('service-worker.js').then(r=>{
+    const show=w=>{$('upd').hidden=false;$('upd').onclick=()=>{asked=true;w.postMessage('skip')}};
+    if(r.waiting&&had)show(r.waiting);
+    r.onupdatefound=()=>{const w=r.installing;w.onstatechange=()=>{if(w.state==='installed'&&had)show(w)}}});
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(asked)location.reload()});
+}
 })();
 </script>
 </body>
